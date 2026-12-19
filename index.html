@@ -1,0 +1,1023 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+  <!-- SEO Meta Tags -->
+  <title>Nexora | Modern Business Solutions & Digital Innovation</title>
+  <meta name="description" content="Nexora builds modern business solutions — web development, UI/UX design, mobile apps, digital marketing, SEO, and cloud services. Elevate your brand with premium digital experiences.">
+  <meta name="keywords" content="business solutions, web development, UI/UX design, digital marketing, SEO, cloud solutions, Nexora">
+  <meta name="author" content="Nexora">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Nexora | Modern Business Solutions & Digital Innovation">
+  <meta property="og:description" content="We build modern business solutions that help brands grow with elegant digital products and strategies.">
+  <meta property="og:image" content="assets/images/og-image.jpg">
+  <meta property="og:url" content="https://nexora.example.com">
+  <meta property="og:site_name" content="Nexora">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Nexora | Modern Business Solutions">
+  <meta name="twitter:description" content="Premium digital solutions for modern businesses.">
+  <meta name="twitter:image" content="assets/images/og-image.jpg">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/logo/favicon.svg">
+  <link rel="apple-touch-icon" href="assets/logo/favicon.svg">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <!-- ========== LOADING SCREEN ========== -->
+  <div id="loader" class="loader" aria-live="polite" aria-label="Loading website">
+    <div class="loader__content">
+      <div class="loader__mark" aria-hidden="true">N</div>
+      <p class="loader__brand">Nexora</p>
+      <div class="loader__bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+        <div class="loader__bar-fill"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========== SCROLL PROGRESS ========== -->
+  <div class="scroll-progress" id="scrollProgress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Page scroll progress"></div>
+
+  <!-- ========== HEADER / NAVBAR ========== -->
+  <header class="header header--transparent" id="header">
+    <nav class="navbar" aria-label="Main navigation">
+      <div class="container navbar__inner">
+        <a href="#home" class="navbar__logo" aria-label="Nexora Home">
+          <img class="logo-dark" src="assets/logo/logo.svg" alt="" width="36" height="36">
+          <img class="logo-light" src="assets/logo/logo-white.svg" alt="" width="36" height="36">
+          <span class="navbar__wordmark">Nexora</span>
+        </a>
+
+        <ul class="navbar__menu" id="navMenu" role="menubar">
+          <li role="none"><a href="#home" class="navbar__link active" role="menuitem">Home</a></li>
+          <li role="none"><a href="#about" class="navbar__link" role="menuitem">About</a></li>
+          <li role="none"><a href="#services" class="navbar__link" role="menuitem">Services</a></li>
+          <li role="none"><a href="#solutions" class="navbar__link" role="menuitem">Solutions</a></li>
+          <li role="none"><a href="#pricing" class="navbar__link" role="menuitem">Pricing</a></li>
+          <li role="none"><a href="#faq" class="navbar__link" role="menuitem">FAQ</a></li>
+          <li role="none"><a href="#contact" class="navbar__link" role="menuitem">Contact</a></li>
+        </ul>
+
+        <a href="#contact" class="btn btn--primary btn--sm navbar__cta">Get Quote</a>
+
+        <button class="navbar__toggle" id="navToggle" aria-label="Open mobile menu" aria-expanded="false" aria-controls="navMenu">
+          <span class="navbar__toggle-bar"></span>
+          <span class="navbar__toggle-bar"></span>
+          <span class="navbar__toggle-bar"></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ========== HERO SECTION ========== -->
+    <section class="hero" id="home" aria-labelledby="hero-brand">
+      <div class="hero__media" aria-hidden="true">
+        <img
+          src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=2000&q=85"
+          alt=""
+          class="hero__photo"
+          width="2000"
+          height="1333">
+        <div class="hero__overlay"></div>
+        <div class="hero__glow"></div>
+        <div class="hero__grain"></div>
+      </div>
+
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <p class="hero__brand" id="hero-brand">Nexora</p>
+          <h1 id="hero-heading" class="hero__title">
+            <span class="hero__title-static">We build</span>
+            <span class="hero__title-typed">
+              <span class="typing-text" data-words="modern business solutions,digital experiences that convert,strategies that scale"></span>
+            </span>
+          </h1>
+          <p class="hero__desc">
+            Elegant products and growth systems for ambitious brands — designed with clarity, engineered for impact.
+          </p>
+          <div class="hero__actions">
+            <a href="#contact" class="btn btn--primary btn--ripple btn--hero">Get Started</a>
+            <a href="#about" class="hero__link">
+              Learn more
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-indicator" aria-label="Scroll to about section">
+        <span class="scroll-indicator__mouse" aria-hidden="true">
+          <span class="scroll-indicator__dot"></span>
+        </span>
+        <span class="scroll-indicator__text">Scroll</span>
+      </a>
+    </section>
+
+    <!-- ========== ABOUT COMPANY ========== -->
+    <section class="section about" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="about__grid">
+          <div class="about__media reveal-left">
+            <img
+              src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=900&q=80"
+              alt="Nexora team collaborating in a modern office"
+              class="about__image"
+              width="640"
+              height="720"
+              loading="lazy">
+          </div>
+
+          <div class="about__content reveal-right">
+            <span class="section-label">About</span>
+            <h2 id="about-heading" class="section-title">Digital excellence, refined since 2010</h2>
+            <p class="about__text">
+              Nexora partners with ambitious brands to turn ideas into scalable digital products. We blend strategy, design, and engineering into experiences that feel effortless — and perform exceptionally.
+            </p>
+            <p class="about__text">
+              From startups to enterprises, every engagement is built on clarity, craftsmanship, and measurable outcomes.
+            </p>
+
+            <div class="about__stats">
+              <div class="about__stat">
+                <strong>15+</strong>
+                <span>Years</span>
+              </div>
+              <div class="about__stat">
+                <strong>200+</strong>
+                <span>Clients</span>
+              </div>
+              <div class="about__stat">
+                <strong>500+</strong>
+                <span>Projects</span>
+              </div>
+              <div class="about__stat">
+                <strong>40+</strong>
+                <span>Awards</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== MISSION & VISION ========== -->
+    <section class="section mission-vision" aria-labelledby="mission-vision-heading">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-label">Purpose</span>
+          <h2 id="mission-vision-heading" class="section-title">Mission &amp; Vision</h2>
+          <p class="section-desc">What drives every product we design and every system we ship.</p>
+        </div>
+
+        <div class="mv__grid">
+          <article class="mv__card reveal-up">
+            <div class="mv__icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/>
+              </svg>
+            </div>
+            <h3 class="mv__title">Our Mission</h3>
+            <p class="mv__text">
+              To empower businesses with intelligent digital solutions that simplify complexity, elevate brand presence, and unlock sustainable growth in a connected world.
+            </p>
+          </article>
+
+          <article class="mv__card reveal-up" style="transition-delay: 0.15s">
+            <div class="mv__icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/>
+              </svg>
+            </div>
+            <h3 class="mv__title">Our Vision</h3>
+            <p class="mv__text">
+              To become the most trusted digital partner for forward-thinking brands — known for elegant design, reliable engineering, and transformative business outcomes.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== SERVICES ========== -->
+    <section class="section services" id="services" aria-labelledby="services-heading">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-label">Services</span>
+          <h2 id="services-heading" class="section-title">Capabilities built for growth</h2>
+          <p class="section-desc">End-to-end digital services to launch, scale, and refine your brand presence.</p>
+        </div>
+
+        <div class="services__grid">
+          <article class="service-card reveal-up">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+            </div>
+            <h3 class="service-card__title">Website Development</h3>
+            <p class="service-card__desc">Custom, high-performance websites built with clean code, modern architecture, and conversion-focused design.</p>
+            <a href="#contact" class="service-card__link">Learn More <span aria-hidden="true">→</span></a>
+          </article>
+
+          <article class="service-card reveal-up">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
+            </div>
+            <h3 class="service-card__title">UI/UX Design</h3>
+            <p class="service-card__desc">Human-centered interfaces that feel intuitive, look refined, and create memorable product experiences.</p>
+            <a href="#contact" class="service-card__link">Learn More <span aria-hidden="true">→</span></a>
+          </article>
+
+          <article class="service-card reveal-up">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+            </div>
+            <h3 class="service-card__title">Mobile Apps</h3>
+            <p class="service-card__desc">Native and cross-platform mobile applications engineered for speed, usability, and long-term scalability.</p>
+            <a href="#contact" class="service-card__link">Learn More <span aria-hidden="true">→</span></a>
+          </article>
+
+          <article class="service-card reveal-up">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+            </div>
+            <h3 class="service-card__title">Digital Marketing</h3>
+            <p class="service-card__desc">Data-driven campaigns across channels that attract the right audience and turn attention into revenue.</p>
+            <a href="#contact" class="service-card__link">Learn More <span aria-hidden="true">→</span></a>
+          </article>
+
+          <article class="service-card reveal-up">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            </div>
+            <h3 class="service-card__title">SEO Optimization</h3>
+            <p class="service-card__desc">Technical and content SEO strategies that improve visibility, authority, and organic search performance.</p>
+            <a href="#contact" class="service-card__link">Learn More <span aria-hidden="true">→</span></a>
+          </article>
+
+          <article class="service-card reveal-up">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></svg>
+            </div>
+            <h3 class="service-card__title">Cloud Solutions</h3>
+            <p class="service-card__desc">Secure, scalable cloud infrastructure and migrations that keep your business agile and always available.</p>
+            <a href="#contact" class="service-card__link">Learn More <span aria-hidden="true">→</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== WHY CHOOSE US ========== -->
+    <section class="section why-us" id="why-us" aria-labelledby="why-heading">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-label">Advantage</span>
+          <h2 id="why-heading" class="section-title">Why brands choose Nexora</h2>
+          <p class="section-desc">Six reasons teams trust us to deliver exceptional digital outcomes.</p>
+        </div>
+
+        <div class="why__grid">
+          <article class="why-card reveal-up">
+            <div class="why-card__icon icon-pulse" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <h3 class="why-card__title">Experienced Team</h3>
+            <p class="why-card__desc">Seasoned designers, developers, and strategists with proven industry expertise.</p>
+          </article>
+
+          <article class="why-card reveal-up">
+            <div class="why-card__icon icon-pulse" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+            </div>
+            <h3 class="why-card__title">Affordable Pricing</h3>
+            <p class="why-card__desc">Transparent packages that deliver premium quality without unnecessary cost.</p>
+          </article>
+
+          <article class="why-card reveal-up">
+            <div class="why-card__icon icon-pulse" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </div>
+            <h3 class="why-card__title">24/7 Support</h3>
+            <p class="why-card__desc">Round-the-clock assistance so your business never waits for answers.</p>
+          </article>
+
+          <article class="why-card reveal-up">
+            <div class="why-card__icon icon-pulse" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+            </div>
+            <h3 class="why-card__title">Secure Solutions</h3>
+            <p class="why-card__desc">Security-first architecture protecting your data, users, and reputation.</p>
+          </article>
+
+          <article class="why-card reveal-up">
+            <div class="why-card__icon icon-pulse" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+            </div>
+            <h3 class="why-card__title">Fast Delivery</h3>
+            <p class="why-card__desc">Agile workflows that ship polished products on time, every time.</p>
+          </article>
+
+          <article class="why-card reveal-up">
+            <div class="why-card__icon icon-pulse" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 9V5a3 3 0 0 0-6 0v4"/><rect x="2" y="9" width="20" height="12" rx="2"/><path d="M12 17h.01"/></svg>
+            </div>
+            <h3 class="why-card__title">Customer Satisfaction</h3>
+            <p class="why-card__desc">98% client satisfaction built on collaboration, clarity, and results.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== PRODUCTS / SOLUTIONS ========== -->
+    <section class="section solutions" id="solutions" aria-labelledby="solutions-heading">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-label">Our Work</span>
+          <h2 id="solutions-heading" class="section-title">Products &amp; Solutions</h2>
+          <p class="section-desc">Purpose-built platforms and products engineered for modern business challenges.</p>
+        </div>
+
+        <div class="solutions__filters reveal-up" role="tablist" aria-label="Solution categories">
+          <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All</button>
+          <button class="filter-btn" data-filter="web" role="tab" aria-selected="false">Web</button>
+          <button class="filter-btn" data-filter="mobile" role="tab" aria-selected="false">Mobile</button>
+          <button class="filter-btn" data-filter="cloud" role="tab" aria-selected="false">Cloud</button>
+          <button class="filter-btn" data-filter="marketing" role="tab" aria-selected="false">Marketing</button>
+        </div>
+
+        <div class="solutions__grid" id="solutionsGrid">
+          <article class="solution-card reveal-up" data-category="web">
+            <div class="solution-card__image">
+              <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&q=80" alt="Analytics dashboard product interface" width="400" height="260" loading="lazy">
+            </div>
+            <div class="solution-card__body">
+              <span class="solution-card__tag">Web</span>
+              <h3 class="solution-card__title">Nexora Analytics</h3>
+              <p class="solution-card__desc">Real-time business intelligence dashboard with actionable insights and custom reporting.</p>
+              <ul class="solution-card__features">
+                <li>Live data sync</li>
+                <li>Custom KPIs</li>
+                <li>Export reports</li>
+              </ul>
+              <a href="#contact" class="btn btn--outline btn--sm">Read More</a>
+            </div>
+          </article>
+
+          <article class="solution-card reveal-up" data-category="mobile">
+            <div class="solution-card__image">
+              <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=600&q=80" alt="Mobile commerce application on smartphone" width="400" height="260" loading="lazy">
+            </div>
+            <div class="solution-card__body">
+              <span class="solution-card__tag">Mobile</span>
+              <h3 class="solution-card__title">CommerceGo App</h3>
+              <p class="solution-card__desc">A seamless mobile commerce experience built for conversion and customer retention.</p>
+              <ul class="solution-card__features">
+                <li>One-tap checkout</li>
+                <li>Push campaigns</li>
+                <li>Offline mode</li>
+              </ul>
+              <a href="#contact" class="btn btn--outline btn--sm">Read More</a>
+            </div>
+          </article>
+
+          <article class="solution-card reveal-up" data-category="cloud">
+            <div class="solution-card__image">
+              <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=600&q=80" alt="Cloud infrastructure and network visualization" width="400" height="260" loading="lazy">
+            </div>
+            <div class="solution-card__body">
+              <span class="solution-card__tag">Cloud</span>
+              <h3 class="solution-card__title">CloudForge Suite</h3>
+              <p class="solution-card__desc">Enterprise-grade cloud migration and infrastructure management for growing teams.</p>
+              <ul class="solution-card__features">
+                <li>Auto-scaling</li>
+                <li>99.9% uptime</li>
+                <li>DevOps ready</li>
+              </ul>
+              <a href="#contact" class="btn btn--outline btn--sm">Read More</a>
+            </div>
+          </article>
+
+          <article class="solution-card reveal-up" data-category="marketing">
+            <div class="solution-card__image">
+              <img src="https://images.unsplash.com/photo-1557838923-2985c318be48?w=600&q=80" alt="Digital marketing campaign strategy board" width="400" height="260" loading="lazy">
+            </div>
+            <div class="solution-card__body">
+              <span class="solution-card__tag">Marketing</span>
+              <h3 class="solution-card__title">Pulse Campaign Hub</h3>
+              <p class="solution-card__desc">Unified marketing automation platform connecting ads, email, and analytics in one place.</p>
+              <ul class="solution-card__features">
+                <li>Multi-channel</li>
+                <li>A/B testing</li>
+                <li>ROI tracking</li>
+              </ul>
+              <a href="#contact" class="btn btn--outline btn--sm">Read More</a>
+            </div>
+          </article>
+
+          <article class="solution-card reveal-up" data-category="web">
+            <div class="solution-card__image">
+              <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?w=600&q=80" alt="CRM software interface on laptop screen" width="400" height="260" loading="lazy">
+            </div>
+            <div class="solution-card__body">
+              <span class="solution-card__tag">Web</span>
+              <h3 class="solution-card__title">ClientFlow CRM</h3>
+              <p class="solution-card__desc">Lightweight CRM tailored for agencies and service businesses managing complex pipelines.</p>
+              <ul class="solution-card__features">
+                <li>Pipeline views</li>
+                <li>Team roles</li>
+                <li>Integrations</li>
+              </ul>
+              <a href="#contact" class="btn btn--outline btn--sm">Read More</a>
+            </div>
+          </article>
+
+          <article class="solution-card reveal-up" data-category="mobile">
+            <div class="solution-card__image">
+              <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=600&q=80" alt="Healthcare wellness mobile app concept" width="400" height="260" loading="lazy">
+            </div>
+            <div class="solution-card__body">
+              <span class="solution-card__tag">Mobile</span>
+              <h3 class="solution-card__title">WellnessTrack</h3>
+              <p class="solution-card__desc">Health and wellness tracking app with personalized insights and coach connectivity.</p>
+              <ul class="solution-card__features">
+                <li>Health sync</li>
+                <li>Goal plans</li>
+                <li>Coach chat</li>
+              </ul>
+              <a href="#contact" class="btn btn--outline btn--sm">Read More</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== STATISTICS ========== -->
+    <section class="section stats" id="stats" aria-labelledby="stats-heading">
+      <div class="container">
+        <div class="section-header section-header--light reveal-up">
+          <span class="section-label section-label--light">By The Numbers</span>
+          <h2 id="stats-heading" class="section-title section-title--light">Our Impact in Numbers</h2>
+        </div>
+
+        <div class="stats__grid">
+          <div class="stat-item reveal-up">
+            <div class="stat-item__number">
+              <span class="counter" data-target="500" data-suffix="+">0</span>
+            </div>
+            <p class="stat-item__label">Projects</p>
+          </div>
+          <div class="stat-item reveal-up">
+            <div class="stat-item__number">
+              <span class="counter" data-target="200" data-suffix="+">0</span>
+            </div>
+            <p class="stat-item__label">Clients</p>
+          </div>
+          <div class="stat-item reveal-up">
+            <div class="stat-item__number">
+              <span class="counter" data-target="15" data-suffix="+">0</span>
+            </div>
+            <p class="stat-item__label">Years</p>
+          </div>
+          <div class="stat-item reveal-up">
+            <div class="stat-item__number">
+              <span class="counter" data-target="98" data-suffix="%">0</span>
+            </div>
+            <p class="stat-item__label">Satisfaction</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== TEAM ========== -->
+    <section class="section team" id="team" aria-labelledby="team-heading">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-label">Our People</span>
+          <h2 id="team-heading" class="section-title">Meet the Team</h2>
+          <p class="section-desc">The creative minds and strategic thinkers behind every Nexora success story.</p>
+        </div>
+
+        <div class="team__grid">
+          <article class="team-card reveal-up">
+            <div class="team-card__photo">
+              <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=400&q=80" alt="Portrait of Alexander Reed, CEO & Founder" width="320" height="360" loading="lazy">
+              <div class="team-card__social">
+                <a href="#" aria-label="Alexander Reed on LinkedIn" class="social-icon">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+                </a>
+                <a href="#" aria-label="Alexander Reed on Twitter" class="social-icon">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg>
+                </a>
+              </div>
+            </div>
+            <h3 class="team-card__name">Alexander Reed</h3>
+            <p class="team-card__role">CEO &amp; Founder</p>
+          </article>
+
+          <article class="team-card reveal-up">
+            <div class="team-card__photo">
+              <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&q=80" alt="Portrait of Sophia Chen, Creative Director" width="320" height="360" loading="lazy">
+              <div class="team-card__social">
+                <a href="#" aria-label="Sophia Chen on LinkedIn" class="social-icon">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+                </a>
+                <a href="#" aria-label="Sophia Chen on Dribbble" class="social-icon">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="10"/><path d="M8.56 2.75c4.37 6.03 6.02 9.42 8.03 17.72m2.54-15.38c-3.72 4.35-8.94 5.66-16.88 5.85m19.5 1.9c-3.5-.93-6.63-.82-8.94 0-2.58.92-5.01 2.86-7.44 6.32" fill="none" stroke="#fff" stroke-width="1.5"/></svg>
+                </a>
+              </div>
+            </div>
+            <h3 class="team-card__name">Sophia Chen</h3>
+            <p class="team-card__role">Creative Director</p>
+          </article>
+
+          <article class="team-card reveal-up">
+            <div class="team-card__photo">
+              <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400&q=80" alt="Portrait of Marcus Rivera, Head of Engineering" width="320" height="360" loading="lazy">
+              <div class="team-card__social">
+                <a href="#" aria-label="Marcus Rivera on LinkedIn" class="social-icon">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+                </a>
+                <a href="#" aria-label="Marcus Rivera on GitHub" class="social-icon">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                </a>
+              </div>
+            </div>
+            <h3 class="team-card__name">Marcus Rivera</h3>
+            <p class="team-card__role">Head of Engineering</p>
+          </article>
+
+          <article class="team-card reveal-up">
+            <div class="team-card__photo">
+              <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=400&q=80" alt="Portrait of Priya Sharma, Marketing Lead" width="320" height="360" loading="lazy">
+              <div class="team-card__social">
+                <a href="#" aria-label="Priya Sharma on LinkedIn" class="social-icon">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+                </a>
+                <a href="#" aria-label="Priya Sharma on Twitter" class="social-icon">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg>
+                </a>
+              </div>
+            </div>
+            <h3 class="team-card__name">Priya Sharma</h3>
+            <p class="team-card__role">Marketing Lead</p>
+          </article>
+        </div>
+      </div>
+    </section
+
+    <!-- ========== PRICING ========== -->
+    <section class="section pricing" id="pricing" aria-labelledby="pricing-heading">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-label">Transparent Plans</span>
+          <h2 id="pricing-heading" class="section-title">Simple, Flexible Pricing</h2>
+          <p class="section-desc">Choose the plan that fits your stage — upgrade anytime as you grow.</p>
+        </div>
+
+        <div class="pricing__grid">
+          <article class="pricing-card reveal-up">
+            <h3 class="pricing-card__name">Starter</h3>
+            <p class="pricing-card__desc">Perfect for small businesses getting started online.</p>
+            <div class="pricing-card__price">
+              <span class="pricing-card__currency">$</span>
+              <span class="pricing-card__amount">499</span>
+              <span class="pricing-card__period">/mo</span>
+            </div>
+            <ul class="pricing-card__features">
+              <li>5-page website</li>
+              <li>Responsive design</li>
+              <li>Basic SEO setup</li>
+              <li>Email support</li>
+              <li>Monthly reports</li>
+            </ul>
+            <a href="#contact" class="btn btn--outline btn--block">Get Started</a>
+          </article>
+
+          <article class="pricing-card pricing-card--popular reveal-up">
+            <span class="pricing-card__badge">Most Popular</span>
+            <h3 class="pricing-card__name">Professional</h3>
+            <p class="pricing-card__desc">Ideal for growing companies that need more power.</p>
+            <div class="pricing-card__price">
+              <span class="pricing-card__currency">$</span>
+              <span class="pricing-card__amount">999</span>
+              <span class="pricing-card__period">/mo</span>
+            </div>
+            <ul class="pricing-card__features">
+              <li>Custom web application</li>
+              <li>UI/UX design system</li>
+              <li>Advanced SEO &amp; analytics</li>
+              <li>Priority support</li>
+              <li>Marketing automation</li>
+              <li>Cloud hosting included</li>
+            </ul>
+            <a href="#contact" class="btn btn--primary btn--block">Get Started</a>
+          </article>
+
+          <article class="pricing-card reveal-up">
+            <h3 class="pricing-card__name">Enterprise</h3>
+            <p class="pricing-card__desc">Full-scale solutions for ambitious organizations.</p>
+            <div class="pricing-card__price">
+              <span class="pricing-card__currency">$</span>
+              <span class="pricing-card__amount">2499</span>
+              <span class="pricing-card__period">/mo</span>
+            </div>
+            <ul class="pricing-card__features">
+              <li>Dedicated product team</li>
+              <li>Custom integrations</li>
+              <li>SLA &amp; 24/7 support</li>
+              <li>Security audits</li>
+              <li>Multi-platform apps</li>
+              <li>Strategy workshops</li>
+            </ul>
+            <a href="#contact" class="btn btn--outline btn--block">Contact Sales</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== TESTIMONIALS ========== -->
+    <section class="section testimonials" id="testimonials" aria-labelledby="testimonials-heading">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-label">Client Stories</span>
+          <h2 id="testimonials-heading" class="section-title">What Our Clients Say</h2>
+          <p class="section-desc">Real feedback from brands that partnered with Nexora to grow.</p>
+        </div>
+
+        <div class="testimonials__slider reveal-up" id="testimonialSlider" aria-roledescription="carousel" aria-label="Client testimonials">
+          <div class="testimonials__track" id="testimonialTrack">
+            <blockquote class="testimonial-slide active" data-index="0" aria-hidden="false">
+              <div class="testimonial-slide__stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <p class="testimonial-slide__text">"Nexora transformed our outdated platform into a modern growth engine. Their attention to detail and strategic thinking exceeded every expectation."</p>
+              <footer class="testimonial-slide__author">
+                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&q=80" alt="James Thornton" width="56" height="56" loading="lazy">
+                <div>
+                  <cite class="testimonial-slide__name">James Thornton</cite>
+                  <span class="testimonial-slide__company">CEO, Meridian Labs</span>
+                </div>
+              </footer>
+            </blockquote>
+
+            <blockquote class="testimonial-slide" data-index="1" aria-hidden="true">
+              <div class="testimonial-slide__stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <p class="testimonial-slide__text">"Working with Nexora felt like adding an elite product team overnight. Clean design, flawless delivery, and communication that never left us guessing."</p>
+              <footer class="testimonial-slide__author">
+                <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&q=80" alt="Elena Vasquez" width="56" height="56" loading="lazy">
+                <div>
+                  <cite class="testimonial-slide__name">Elena Vasquez</cite>
+                  <span class="testimonial-slide__company">Founder, Bloom &amp; Co</span>
+                </div>
+              </footer>
+            </blockquote>
+
+            <blockquote class="testimonial-slide" data-index="2" aria-hidden="true">
+              <div class="testimonial-slide__stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <p class="testimonial-slide__text">"From branding to cloud infrastructure, Nexora handled everything with precision. Our conversion rate jumped 62% within three months of launch."</p>
+              <footer class="testimonial-slide__author">
+                <img src="https://images.unsplash.com/photo-1500648767791-11c2bd600100?w=100&q=80" alt="David Okonkwo" width="56" height="56" loading="lazy">
+                <div>
+                  <cite class="testimonial-slide__name">David Okonkwo</cite>
+                  <span class="testimonial-slide__company">CTO, Apex Retail</span>
+                </div>
+              </footer>
+            </blockquote>
+
+            <blockquote class="testimonial-slide" data-index="3" aria-hidden="true">
+              <div class="testimonial-slide__stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <p class="testimonial-slide__text">"The team at Nexora doesn't just execute — they elevate. Every recommendation felt intentional, and the final product speaks for itself."</p>
+              <footer class="testimonial-slide__author">
+                <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&q=80" alt="Aisha Patel" width="56" height="56" loading="lazy">
+                <div>
+                  <cite class="testimonial-slide__name">Aisha Patel</cite>
+                  <span class="testimonial-slide__company">CMO, Horizon Finance</span>
+                </div>
+              </footer>
+            </blockquote>
+          </div>
+
+          <div class="testimonials__controls">
+            <button class="slider-btn slider-btn--prev" id="sliderPrev" aria-label="Previous testimonial">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
+            </button>
+            <div class="testimonials__dots" id="sliderDots" role="tablist" aria-label="Testimonial navigation"></div>
+            <button class="slider-btn slider-btn--next" id="sliderNext" aria-label="Next testimonial">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== FAQ ========== -->
+    <section class="section faq" id="faq" aria-labelledby="faq-heading">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-label">Got Questions?</span>
+          <h2 id="faq-heading" class="section-title">Frequently Asked Questions</h2>
+          <p class="section-desc">Answers to the most common questions about working with Nexora.</p>
+        </div>
+
+        <div class="faq__list reveal-up" id="faqList">
+          <div class="faq__item">
+            <button class="faq__question" aria-expanded="false" aria-controls="faq-answer-1" id="faq-q-1">
+              <span>How long does a typical project take?</span>
+              <span class="faq__icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq__answer" id="faq-answer-1" role="region" aria-labelledby="faq-q-1">
+              <p>Project timelines vary by scope. A standard business website typically takes 4–6 weeks, while custom web applications or mobile apps range from 8–16 weeks. We provide a detailed timeline during our discovery phase.</p>
+            </div>
+          </div>
+
+          <div class="faq__item">
+            <button class="faq__question" aria-expanded="false" aria-controls="faq-answer-2" id="faq-q-2">
+              <span>Do you offer ongoing support after launch?</span>
+              <span class="faq__icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq__answer" id="faq-answer-2" role="region" aria-labelledby="faq-q-2">
+              <p>Yes. Every plan includes a post-launch support window, and we offer retainer packages for continuous maintenance, updates, and optimization so your product keeps performing at its best.</p>
+            </div>
+          </div>
+
+          <div class="faq__item">
+            <button class="faq__question" aria-expanded="false" aria-controls="faq-answer-3" id="faq-q-3">
+              <span>Can you work with our existing brand guidelines?</span>
+              <span class="faq__icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq__answer" id="faq-answer-3" role="region" aria-labelledby="faq-q-3">
+              <p>Absolutely. We love collaborating within established brand systems. If you don't have guidelines yet, our design team can create a complete visual identity as part of the engagement.</p>
+            </div>
+          </div>
+
+          <div class="faq__item">
+            <button class="faq__question" aria-expanded="false" aria-controls="faq-answer-4" id="faq-q-4">
+              <span>What industries do you specialize in?</span>
+              <span class="faq__icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq__answer" id="faq-answer-4" role="region" aria-labelledby="faq-q-4">
+              <p>We've successfully delivered projects across SaaS, fintech, healthcare, e-commerce, education, and professional services. Our process adapts to industry-specific requirements and compliance needs.</p>
+            </div>
+          </div>
+
+          <div class="faq__item">
+            <button class="faq__question" aria-expanded="false" aria-controls="faq-answer-5" id="faq-q-5">
+              <span>How do payments and pricing work?</span>
+              <span class="faq__icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq__answer" id="faq-answer-5" role="region" aria-labelledby="faq-q-5">
+              <p>We offer both fixed-price packages and flexible monthly retainers. Projects typically begin with a deposit, followed by milestone-based payments. Enterprise clients can arrange custom billing schedules.</p>
+            </div>
+          </div>
+
+          <div class="faq__item">
+            <button class="faq__question" aria-expanded="false" aria-controls="faq-answer-6" id="faq-q-6">
+              <span>Do you provide SEO and marketing services?</span>
+              <span class="faq__icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq__answer" id="faq-answer-6" role="region" aria-labelledby="faq-q-6">
+              <p>Yes. Beyond development, we offer comprehensive SEO, content strategy, paid advertising, and marketing automation — either bundled with your project or as standalone services.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CONTACT ========== -->
+    <section class="section contact" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-label">Get In Touch</span>
+          <h2 id="contact-heading" class="section-title">Let's Build Something Great</h2>
+          <p class="section-desc">Tell us about your project — we'll respond within one business day.</p>
+        </div>
+
+        <div class="contact__grid">
+          <div class="contact__info reveal-left">
+            <div class="contact__info-card glass-card">
+              <div class="contact__info-item">
+                <div class="contact__info-icon" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                </div>
+                <div>
+                  <h3>Office</h3>
+                  <p>120 Innovation Drive, Suite 400<br>San Francisco, CA 94107</p>
+                </div>
+              </div>
+              <div class="contact__info-item">
+                <div class="contact__info-icon" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                </div>
+                <div>
+                  <h3>Phone</h3>
+                  <p><a href="tel:+14155550198">+1 (415) 555-0198</a></p>
+                </div>
+              </div>
+              <div class="contact__info-item">
+                <div class="contact__info-icon" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                </div>
+                <div>
+                  <h3>Email</h3>
+                  <p><a href="mailto:hello@nexora.example.com">hello@nexora.example.com</a></p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact__form reveal-right" id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="contactName">Full Name <span aria-hidden="true">*</span></label>
+                <input type="text" id="contactName" name="name" placeholder="John Doe" required autocomplete="name" aria-required="true">
+                <span class="form-error" id="nameError" role="alert"></span>
+              </div>
+              <div class="form-group">
+                <label for="contactEmail">Email <span aria-hidden="true">*</span></label>
+                <input type="email" id="contactEmail" name="email" placeholder="john@company.com" required autocomplete="email" aria-required="true">
+                <span class="form-error" id="emailError" role="alert"></span>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="contactPhone">Phone</label>
+                <input type="tel" id="contactPhone" name="phone" placeholder="+1 (555) 000-0000" autocomplete="tel">
+                <span class="form-error" id="phoneError" role="alert"></span>
+              </div>
+              <div class="form-group">
+                <label for="contactSubject">Subject <span aria-hidden="true">*</span></label>
+                <input type="text" id="contactSubject" name="subject" placeholder="Project inquiry" required aria-required="true">
+                <span class="form-error" id="subjectError" role="alert"></span>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="contactMessage">Message <span aria-hidden="true">*</span></label>
+              <textarea id="contactMessage" name="message" rows="5" placeholder="Tell us about your project..." required aria-required="true"></textarea>
+              <span class="form-error" id="messageError" role="alert"></span>
+            </div>
+            <button type="submit" class="btn btn--primary btn--ripple btn--block">Send Message</button>
+            <div class="form-success" id="formSuccess" role="status" aria-live="polite" hidden>
+              Thank you! Your message has been sent successfully. We'll be in touch soon.
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== NEWSLETTER ========== -->
+    <section class="section newsletter" id="newsletter" aria-labelledby="newsletter-heading">
+      <div class="container">
+        <div class="newsletter__box reveal-up">
+          <div class="newsletter__content">
+            <h2 id="newsletter-heading" class="newsletter__title">Stay Ahead of the Curve</h2>
+            <p class="newsletter__desc">Subscribe for insights on digital strategy, design trends, and product growth — no spam, ever.</p>
+          </div>
+          <form class="newsletter__form" id="newsletterForm" novalidate>
+            <div class="newsletter__input-wrap">
+              <label for="newsletterEmail" class="sr-only">Email address</label>
+              <input type="email" id="newsletterEmail" name="email" placeholder="Enter your email" required aria-required="true" autocomplete="email">
+              <button type="submit" class="btn btn--primary btn--ripple">Subscribe</button>
+            </div>
+            <span class="form-error" id="newsletterError" role="alert"></span>
+            <span class="form-success form-success--inline" id="newsletterSuccess" role="status" aria-live="polite" hidden>
+              You're subscribed! Welcome to the Nexora community.
+            </span>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== GOOGLE MAP ========== -->
+    <section class="section map-section" id="map" aria-labelledby="map-heading">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-label">Visit Us</span>
+          <h2 id="map-heading" class="section-title">Our Office Location</h2>
+        </div>
+        <div class="map__wrap reveal-up">
+          <iframe
+            class="map__iframe"
+            title="Nexora office location on Google Maps"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.019752182894!2d-122.399972823588!3d37.78764971205094!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8085807d2a0c8e7d%3A0x4a501067f0d6c0e1!2sSan%20Francisco%2C%20CA!5e0!3m2!1sen!2sus!4v1700000000000!5m2!1sen!2sus"
+            width="100%"
+            height="450"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            aria-label="Interactive map showing Nexora office in San Francisco">
+          </iframe>
+          <div class="map__info glass-card">
+            <h3>Nexora HQ</h3>
+            <p>120 Innovation Drive, Suite 400<br>San Francisco, CA 94107</p>
+            <p><strong>Hours:</strong> Mon–Fri, 9:00 AM – 6:00 PM PST</p>
+            <a href="https://maps.google.com" target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--sm">Get Directions</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="#home" class="footer__logo" aria-label="Nexora Home">
+            <img src="assets/logo/logo-white.svg" alt="" width="36" height="36">
+            <span class="footer__wordmark">Nexora</span>
+          </a>
+          <p class="footer__tagline">Building modern business solutions that inspire growth and deliver lasting impact.</p>
+          <div class="footer__social">
+            <a href="#" class="social-icon" aria-label="Nexora on Facebook">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+            <a href="#" class="social-icon" aria-label="Nexora on Twitter">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg>
+            </a>
+            <a href="#" class="social-icon" aria-label="Nexora on LinkedIn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            </a>
+            <a href="#" class="social-icon" aria-label="Nexora on Instagram">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer__col">
+          <h3 class="footer__heading">Quick Links</h3>
+          <ul class="footer__links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#solutions">Solutions</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h3 class="footer__heading">Services</h3>
+          <ul class="footer__links">
+            <li><a href="#services">Web Development</a></li>
+            <li><a href="#services">UI/UX Design</a></li>
+            <li><a href="#services">Mobile Apps</a></li>
+            <li><a href="#services">Digital Marketing</a></li>
+            <li><a href="#services">SEO</a></li>
+            <li><a href="#services">Cloud Solutions</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h3 class="footer__heading">Contact Info</h3>
+          <ul class="footer__contact">
+            <li>120 Innovation Drive, Suite 400<br>San Francisco, CA 94107</li>
+            <li><a href="tel:+14155550198">+1 (415) 555-0198</a></li>
+            <li><a href="mailto:hello@nexora.example.com">hello@nexora.example.com</a></li>
+          </ul>
+          <form class="footer__newsletter" id="footerNewsletter" novalidate>
+            <label for="footerEmail" class="sr-only">Newsletter email</label>
+            <div class="footer__newsletter-row">
+              <input type="email" id="footerEmail" placeholder="Your email" required aria-required="true">
+              <button type="submit" class="btn btn--accent btn--sm" aria-label="Subscribe to newsletter">Go</button>
+            </div>
+            <span class="form-error" id="footerNewsletterError" role="alert"></span>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>&copy; <span id="copyrightYear">2026</span> Nexora. All rights reserved.</p>
+        <div class="footer__legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========== BACK TO TOP ========== -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+
+  <!-- Scripts -->
+  <script src="js/faq.js" defer></script>
+  <script src="js/counter.js" defer></script>
+  <script src="js/slider.js" defer></script>
+  <script src="js/script.js" defer></script>
+</body>
+</html>
